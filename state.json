@@ -1,7 +1,6 @@
 {
-  "run_count": 432,
+  "run_count": 433,
   "recent_topics": [
-    "You don't need motivation. You need this.",
     "Your skeleton replaces itself every 10 years",
     "Your skeleton replaces itself every 10 years",
     "Your skeleton replaces itself every 10 years",
@@ -48,25 +47,12 @@
     "Your skeleton replaces itself every 10 years",
     "Your skeleton replaces itself every 10 years",
     "How AI actually 'reads' your messages",
+    "Your skeleton replaces itself every 10 years",
     "Your skeleton replaces itself every 10 years",
     "Your skeleton replaces itself every 10 years",
     "Your skeleton replaces itself every 10 years"
   ],
   "history": [
-    {
-      "time": "20260826_131633",
-      "niche": "motivation",
-      "title": "You don't need motivation. You need this.",
-      "instagram": "18026393003888117",
-      "metrics": {
-        "views": 9,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saved": 0
-      },
-      "metrics_at": "20260902_080113"
-    },
     {
       "time": "20260826_191454",
       "niche": "facts",
@@ -1186,6 +1172,11 @@
     },
     {
       "time": "20261130_131707",
+      "niche": "facts",
+      "title": "Your skeleton replaces itself every 10 years"
+    },
+    {
+      "time": "20261201_233348",
       "niche": "facts",
       "title": "Your skeleton replaces itself every 10 years"
     }
