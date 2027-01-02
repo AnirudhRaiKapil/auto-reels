@@ -1,7 +1,6 @@
 {
-  "run_count": 483,
+  "run_count": 484,
   "recent_topics": [
-    "You don't need motivation. You need this.",
     "How AI actually 'reads' your messages",
     "Your skeleton replaces itself every 10 years",
     "You don't need motivation. You need this.",
@@ -50,14 +49,10 @@
     "How AI actually 'reads' your messages",
     "Your skeleton replaces itself every 10 years",
     "You don't need motivation. You need this.",
-    "How AI actually 'reads' your messages"
+    "How AI actually 'reads' your messages",
+    "Your skeleton replaces itself every 10 years"
   ],
   "history": [
-    {
-      "time": "20260916_185726",
-      "niche": "facts",
-      "title": "Your skeleton replaces itself every 10 years"
-    },
     {
       "time": "20260917_083506",
       "niche": "facts",
@@ -1052,6 +1047,11 @@
       "time": "20270101_191014",
       "niche": "ai_news",
       "title": "How AI actually 'reads' your messages"
+    },
+    {
+      "time": "20270102_170508",
+      "niche": "facts",
+      "title": "Your skeleton replaces itself every 10 years"
     }
   ]
 }
